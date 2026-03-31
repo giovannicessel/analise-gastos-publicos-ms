@@ -1,0 +1,7 @@
+towardsdatascience.com
+
+statisticshowto.com
+
+bookdown.org/luisfca/docs
+
+livros: probability and statistics degroot
